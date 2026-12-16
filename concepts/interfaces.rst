@@ -128,7 +128,7 @@ MocapSystemInfo
    
    # Fully qualified node name of the driver, used as the system id.
    string system
-   # Kind of system: "optitrack", "vicon", "qualisys", "gazebo", "sim", ...
+   # Kind of system: "nokov", "optitrack", "vicon", "qualisys", "gazebo", "sim", ...
    string type
    # Frame of the published data.
    string frame_id

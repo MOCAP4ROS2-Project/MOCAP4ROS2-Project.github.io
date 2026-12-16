@@ -15,7 +15,7 @@ MOCAP4ROS2
 
 .. rst-class:: lead
 
-   Motion capture for ROS 2: one interface for OptiTrack, Vicon, Qualisys and Gazebo,
+   Motion capture for ROS 2: one interface for NOKOV, OptiTrack, Vicon, Qualisys and Gazebo,
    and tools that work with all of them — ground truth for robots, human motion
    analysis, recording and monitoring.
 
@@ -33,7 +33,7 @@ MOCAP4ROS2
       :link: systems/index
       :link-type: doc
 
-      OptiTrack (official NatNet SDK or open implementation), Vicon DataStream 1.13,
+      NOKOV (XINGYING), OptiTrack (official NatNet SDK or open implementation), Vicon DataStream 1.13,
       Qualisys QTM, plus a simulated system and a Gazebo plugin.
 
    .. grid-item-card:: :octicon:`git-branch` One interface

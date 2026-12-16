@@ -24,6 +24,12 @@ MOCAP4ROS2 2.0 supports every active ROS 2 distribution from a single code base.
      - binary
      - binary
      - source
+   * - NOKOV driver
+     - source
+     - source
+     - source
+     - source
+     - source
    * - Gazebo plugin
      - —
      - binary
@@ -47,6 +53,8 @@ and the driver of your system:
    $ sudo apt install ros-$ROS_DISTRO-mocap4r2-vicon-driver       # Vicon
    $ sudo apt install ros-$ROS_DISTRO-mocap4r2-qualisys-driver    # Qualisys (QTM)
    $ sudo apt install ros-$ROS_DISTRO-mocap4r2-gz-plugin          # Gazebo (Jazzy and newer)
+
+The NOKOV driver is built from source; see :doc:`/systems/nokov` for its instructions.
 
 Ground truth and human motion tools:
 
@@ -72,6 +80,7 @@ From source
 The Vicon and Qualisys SDKs are included in their repositories (both are MIT licensed).
 For OptiTrack, see :doc:`/systems/optitrack` to choose between the open NatNet
 implementation (included) and the official NatNet SDK (installed separately).
+The NOKOV driver and its XINGYING SDK are included in the repository (BSD 3-Clause licensed).
 
 Check the installation
 **********************

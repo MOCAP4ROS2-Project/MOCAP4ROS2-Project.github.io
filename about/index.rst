@@ -46,8 +46,8 @@ License
 
 MOCAP4ROS2 is released under the Apache 2.0 license. The Vicon DataStream SDK and the
 Qualisys C++ SDK included in the drivers are MIT licensed (TinyXML-2, used by the
-Qualisys SDK, is zlib licensed). The official OptiTrack NatNet SDK is not included;
-it is governed by the OptiTrack Plugins EULA.
+Qualisys SDK, is zlib licensed). The NOKOV driver and the XINGYING SDK included in it are BSD 3-Clause licensed.
+The official OptiTrack NatNet SDK is not included; it is governed by the OptiTrack Plugins EULA.
 
 Funding
 *******
