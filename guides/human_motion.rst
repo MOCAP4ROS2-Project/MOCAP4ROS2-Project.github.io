@@ -4,7 +4,7 @@ Human motion
 Skeletons
 *********
 
-Skeletons of OptiTrack, Vicon (subjects with several segments) and Qualisys are
+Skeletons of NOKOV, OptiTrack, Vicon (subjects with several segments) and Qualisys are
 published on ``skeletons`` with the same structure: segments with ids, names, parent
 and global pose. ``mocap4r2_marker_viz`` draws them, and ``skeleton_publisher`` turns
 them into TF (``<skeleton>/<segment>``, to use RViz or ``tf2`` tools) and joint

@@ -1,4 +1,4 @@
-Nokov (XINGYING)
+NOKOV (XINGYING)
 ################
 
 ``mocap4r2_nokov_driver`` is developed and maintained by `NOKOV
@@ -7,7 +7,7 @@ Nokov (XINGYING)
 derives from ``MocapSystemNode`` and publishes the MOCAP4ROS2 interfaces, so the CLI,
 the terminal UI, ground truth and recording work with it as with any other system.
 
-It uses the Nokov SDK, included in the repository as prebuilt libraries for x86_64,
+It uses the NOKOV SDK, included in the repository as prebuilt libraries for x86_64,
 aarch64 and armhf. It is not released as a binary package: build it from source.
 
 .. raw:: html

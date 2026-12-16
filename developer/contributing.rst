@@ -17,6 +17,8 @@ Repositories
        ``mocap4r2_tools``
    * - :repo:`mocap4ros2_optitrack`
      - ``mocap4r2_optitrack_driver``
+   * - `mocap4ros2_nokov <https://github.com/NOKOV-MOCAP/mocap4ros2_nokov/tree/v2.0>`_
+     - ``mocap4r2_nokov_driver``
    * - :repo:`mocap4ros2_vicon`
      - ``mocap4r2_vicon_driver``
    * - :repo:`mocap4ros2_qualisys`

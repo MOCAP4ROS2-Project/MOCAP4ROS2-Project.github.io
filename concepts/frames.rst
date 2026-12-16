@@ -11,6 +11,9 @@ software:
 * OptiTrack Motive streams Y-up by default: set ``up_axis: y`` (the default) and the
   driver rotates positions and orientations to Z-up. If Motive streams Z-up, set
   ``up_axis: z``.
+* NOKOV XINGYING streams Z-up by default: set ``up_axis: z`` (the default). If
+  XINGYING is configured to stream Y-up data, set ``up_axis: y`` and the driver
+  rotates positions and orientations to Z-up.
 * Qualisys QTM uses the up axis of its calibration; the driver reads it
   (``up_axis: auto``) and converts any of ±X, ±Y, ±Z.
 * Vicon is already Z-up; the driver converts millimetres to metres.

@@ -80,4 +80,4 @@ Rules
 * Write the SDK-independent part (frame conversion) as pure functions and test them;
   the existing drivers test their integration against fake servers or fake sources.
 
-The OptiTrack, Vicon and Qualisys drivers are complete examples of this structure.
+The NOKOV, OptiTrack, Vicon and Qualisys drivers are complete examples of this structure.

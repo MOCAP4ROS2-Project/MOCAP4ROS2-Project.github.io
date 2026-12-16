@@ -15,7 +15,7 @@
         return;
       }
     } catch (e) { /* storage unavailable */ }
-    fetch(`https://api.github.com/repos/MOCAP4ROS2-Project/${repo}`)
+    fetch(`https://api.github.com/repos/${repo}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
         if (!d) {

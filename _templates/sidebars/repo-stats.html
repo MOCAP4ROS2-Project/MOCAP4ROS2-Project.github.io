@@ -2,6 +2,7 @@
     repository card of the theme. Stars and forks are filled by _static/repo_cards.js. -#}
 {%- set repos = [
   ("mocap4r2", "MOCAP4ROS2 core and tools"),
+  ("mocap4ros2_nokov", "NOKOV"),
   ("mocap4ros2_optitrack", "OptiTrack"),
   ("mocap4ros2_vicon", "Vicon"),
   ("mocap4ros2_qualisys", "Qualisys"),
@@ -11,7 +12,8 @@
   <p class="mocap4r2-repos-title">Repositories</p>
   {%- for name, label in repos %}
   <a class="mocap4r2-repo{% if loop.first %} mocap4r2-repo-main{% endif %}"
-     href="https://github.com/MOCAP4ROS2-Project/{{ name }}" data-repo="{{ name }}">
+     href="{% if name == 'mocap4ros2_nokov' %}https://github.com/NOKOV-MOCAP/{{ name }}/tree/v2.0{% else %}https://github.com/MOCAP4ROS2-Project/{{ name }}{% endif %}"
+     data-repo="{% if name == 'mocap4ros2_nokov' %}NOKOV-MOCAP/{{ name }}{% else %}MOCAP4ROS2-Project/{{ name }}{% endif %}">
     <iconify-icon icon="simple-icons:github" class="mocap4r2-repo-icon"></iconify-icon>
     <span class="mocap4r2-repo-text">
       <span class="mocap4r2-repo-label">{{ label }}</span>
